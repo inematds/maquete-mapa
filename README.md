@@ -6,7 +6,7 @@
 
 ## O que é
 
-O Maquete no Mapa é um kit grátis que transforma a ficha de um prédio num vídeo vertical de 5 segundos, sem som. O pino cai no mapa de ruas de verdade e a maquete 3D sobe andar por andar. Serve para quem vende imóvel na planta, para construtora pequena e para quem faz vídeo para clientes. Traz três versões da mesma cena, criadas por três IAs (Opus 5.5, Astra 6.3 e Fable 5.2). Você precisa de um computador e do Claude Code ou do Codex.
+O Maquete no Mapa é um kit grátis que transforma a ficha de um prédio num vídeo vertical de 5 segundos, sem som. O pino cai no mapa de ruas de verdade e a maquete 3D sobe andar por andar. Serve para quem vende imóvel na planta, para construtora pequena e para quem faz vídeo para clientes. Traz três versões da mesma cena, criadas por três IAs (Opus 5.5, Astra 6.3 e Fable 5.2). Você precisa de um computador e do Claude Code ou do Codex, com a assinatura do Claude ou do ChatGPT. Testado em Linux; Windows e Mac ainda não.
 
 ## 📖 Guia de uso
 
@@ -82,7 +82,7 @@ Mesmo pedido, mesma ficha e mesmo mapa; uma rodada por IA, as três ao mesmo tem
 | Tempo para criar a cena | 8 min 1 s | 3 min 53 s | 30 min 56 s |
 | Rodadas de correção, pelo relato da IA | 4 | 3 | 4 |
 | Tempo para gerar o vídeo | 18 s | 7 s | 11 s |
-| Limite conhecido | nome da rua corta no fim | mapa escuro; só dois telhados | começo mostra pouca rua; em prédio baixo o pino encosta no texto por um instante |
+| Limite conhecido | nome da rua aparece cortado em parte do vídeo | mapa escuro; nome da rua some quando o prédio sobe; só dois telhados | começo mostra pouca rua; o nome da rua pode sumir antes do fim; em prédio baixo o pino encosta no texto por um instante |
 
 Depois do teste, a versão Opus ganhou uma faixa escura atrás do crédito do mapa. O resto está como cada IA entregou. É o resultado de um teste, não uma nota geral das IAs.
 
