@@ -1,0 +1,93 @@
+# Model on the Map
+
+[![Model on the Map: your building rises floor by floor](guia/assets/banner-en.jpg)](https://inematds.github.io/maquete-mapa/guia/en/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## What it is
+
+Model on the Map is a free kit that turns a building specification into a silent, 5-second vertical video. A pin drops onto a real street map, and the 3D model rises floor by floor. It’s designed for people who sell properties before construction, small construction companies, and people who make videos for clients. It includes three versions of the same scene, created by three AI models (Opus 5.5, Astra 6.3, and Fable 5.2). You need a computer and either Claude Code or Codex.
+
+## 📖 User guide
+
+Full guide with all three versions at **https://inematds.github.io/maquete-mapa/guia/en/** · [Build from scratch](PLAYBOOK.en.md)
+
+## Getting started without coding
+
+Open Claude Code or Codex in a folder of your own and paste this:
+
+```text
+Read the repository at https://github.com/inematds/maquete-mapa (README.md and fichas/vinhedo-21.json). I want a 5-second video of my building rising on the map. Before installing or creating anything, tell me in plain language what’s missing from my computer and wait for my approval. Then ask me one thing at a time: the building name, the city and street address of the site, the building’s width and depth, the number of floors above the ground floor, the number of windows per floor, whether there’s a balcony, whether the roof is gabled or flat, the colors, and the two phrases that appear on screen. If I don’t know a measurement, tell me it’s an estimate and ask me to confirm it. Don’t make up measurements. Work with me to find the site’s latitude and longitude, download the map, create my specification without changing the examples, and show it to me in Portuguese before generating anything. Once I approve, generate preview images followed by the video in all three versions, and tell me where the files are. If it’s a real building, the on-screen notice must say "illustrative model".
+```
+
+## What it doesn’t do
+
+- It doesn’t make the entire ad. It provides a 5-second intro with no music, floor plan, price, or contact information.
+- It can’t reproduce curved façades or non-rectangular floor plans.
+- The illustrative model doesn’t replace the approved building design.
+
+---
+
+## Technical installation
+
+### Prerequisites
+
+- Node.js 20 or later, Python 3.8 or later, FFmpeg, and Playwright with Chromium.
+- Tested on Linux ARM64 (Ubuntu) with Node 24, Python 3.12, and an NVIDIA GB10 GPU on 13/12/2026. Windows and macOS were not tested.
+
+```bash
+git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+npm install -g playwright && npx playwright install --with-deps chromium
+node ferramentas/maquete.mjs --versao todas      # ready-to-run example
+```
+
+### Files
+
+| Path | Purpose |
+|---|---|
+| `fichas/*.json` | One file per building with dimensions, colors, and text |
+| `dados/mapas/*.json` | Streets around the site, in meters |
+| `versoes/opus`, `astra`, `fable` | The three scenes |
+| `comum/` | three.js (MIT license), the Sora font (SIL OFL), and the page that opens the scene |
+| `ferramentas/mapa.py` | Downloads the map from OpenStreetMap |
+| `ferramentas/maquete.mjs` | Validates the building specification and generates preview images or video |
+| `PEDIDO.md` | The prompt for creating another version |
+| `testes/rodar.sh` | 9 tests |
+
+### The building specification
+
+Copy `fichas/vinhedo-21.json`. `andares` counts the floors **above the ground floor**. `giro_graus` rotates the building. A value of 0 points the front south. All three versions support `"duas aguas"` and `"laje plana"` roofs. If a value falls outside the allowed range, the program rejects it and names the field.
+
+## The process from start to finish
+
+🧠 you · 🤖 Claude Code or Codex · ⚙️ program
+
+| # | Step | Who | Command |
+|---|---|---|---|
+| 1 | Provide the address, dimensions, colors, and text | 🧠 | — |
+| 2 | Download the map using the latitude and longitude of the center of the site | ⚙️ | `python3 ferramentas/mapa.py -25.43050 -49.26780 dados/mapas/meu.json` |
+| 3 | Create the building specification from the example | 🤖 | `cp fichas/vinhedo-21.json fichas/meu.json` and edit |
+| 4 | Review the preview images | 🧠 | `node ferramentas/maquete.mjs --ficha fichas/meu.json --mapa dados/mapas/meu.json --versao todas --folha` |
+| 5 | Generate the videos | ⚙️ | Same command without `--folha` → `saida/meu/<versao>/video.mp4` |
+| 6 | Choose a version and finish it in a video editor | 🧠 | — |
+
+If you don’t have a GPU, add `--sem-gpu` (much slower). Run the tests with `bash testes/rodar.sh` → `9/9`.
+
+## How the three versions were made (13/12/2026)
+
+All three AI models ran at the same time, with one run per model using the same prompt, building specification, and map.
+
+| | Opus 5.5 (medium) | Astra 6.3 (medium) | Fable 5.2 (high) |
+|---|---|---|---|
+| Time to create the scene | 8 min 1 s | 3 min 53 s | 30 min 56 s |
+| Rounds of revisions, as reported by the AI | 4 | 3 | 4 |
+| Time to generate the video | 18 s | 7 s | 11 s |
+| Known limitation | The street name gets cut off at the end | The map is dark and only two roof types are supported | The opening shows little of the street. With a short building, the pin briefly touches the text. |
+
+After the test, the Opus version got a dark strip behind the map attribution. Everything else is as each AI delivered it. These results reflect performance on this specific test.
+
+## License
+
+The code is licensed under MIT. The maps are © OpenStreetMap contributors and licensed under the ODbL. Keep the attribution on screen. The buildings in the examples are fictional.
+
+INEMA.CLUB · https://inema.club

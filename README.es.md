@@ -1,0 +1,93 @@
+# Maqueta en el mapa
+
+[![Maqueta en el mapa, tu edificio se construye piso a piso](guia/assets/banner-es.jpg)](https://inematds.github.io/maquete-mapa/guia/es/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## Qué es
+
+Maqueta en el mapa es un kit gratuito que convierte la ficha de un edificio en un video vertical de 5 segundos, sin sonido. El marcador cae sobre un mapa de calles reales y la maqueta 3D se levanta piso a piso. Está pensado para quienes venden inmuebles sobre plano, para pequeñas constructoras y para quienes hacen videos para clientes. Incluye tres versiones de la misma escena, creadas por tres IA (Opus 5.5, Astra 6.3 y Fable 5.2). Necesitas una computadora y Claude Code o Codex.
+
+## 📖 Guía de uso
+
+Guía completa con las tres versiones **https://inematds.github.io/maquete-mapa/guia/es/** · Construcción desde cero en [PLAYBOOK.es.md](PLAYBOOK.es.md)
+
+## Para empezar sin programar
+
+Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
+
+```text
+Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/vinhedo-21.json). Quiero un video de 5 segundos en el que mi edificio se levante sobre el mapa. Antes de instalar o crear nada, dime en palabras sencillas qué le falta a mi computadora y espera mi aprobación. Después pregúntame, una cosa a la vez, el nombre del edificio, la ciudad y la dirección del terreno, el ancho y el fondo, cuántos pisos hay por encima de la planta baja, cuántas ventanas hay por piso, si tiene balcón, si el techo es a dos aguas o plano, los colores y las dos frases que aparecen en pantalla. Si no sé alguna medida, di que es una estimación y pídeme que la confirme. No la inventes. Busca conmigo la latitud y la longitud del terreno, descarga el mapa, crea mi ficha sin modificar los ejemplos y muéstramela en portugués antes de generar nada. Cuando te dé mi aprobación, genera imágenes para revisar la escena y después el video en las tres versiones. Dime dónde están los archivos. Si es un edificio real, el aviso en pantalla debe decir "maqueta ilustrativa".
+```
+
+## Qué no hace
+
+- No crea el anuncio completo. Genera 5 segundos de apertura, sin música, plano, precio ni datos de contacto.
+- No reproduce fachadas curvas ni plantas que no sean rectangulares.
+- No sustituye el proyecto aprobado. Es una maqueta ilustrativa.
+
+---
+
+## Instalación técnica
+
+### Requisitos previos
+
+- Node.js 20 o posterior, Python 3.8 o posterior, FFmpeg y Playwright con Chromium.
+- Probado en Linux ARM64 (Ubuntu) con Node 24, Python 3.12 y una tarjeta NVIDIA GB10 el 13/12/2026. No se ha probado en Windows ni en macOS.
+
+```bash
+git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
+npm install -g playwright && npx playwright install --with-deps chromium
+node ferramentas/maquete.mjs --versao todas      # ejemplo listo para usar
+```
+
+### Archivos
+
+| Ruta | Para qué sirve |
+|---|---|
+| `fichas/*.json` | un archivo por edificio con medidas, colores y textos |
+| `dados/mapas/*.json` | calles alrededor del terreno, en metros |
+| `versoes/opus`, `astra`, `fable` | las tres escenas |
+| `comum/` | three.js (licencia MIT), la fuente Sora (SIL OFL) y la página que abre la escena |
+| `ferramentas/mapa.py` | descarga el mapa de OpenStreetMap |
+| `ferramentas/maquete.mjs` | valida la ficha y genera imágenes o video |
+| `PEDIDO.md` | la petición para crear otra versión |
+| `testes/rodar.sh` | 9 pruebas |
+
+### La ficha
+
+Copia `fichas/vinhedo-21.json`. `andares` cuenta los pisos **por encima de la planta baja**. `giro_graus` gira el edificio. Con 0, la fachada queda orientada al sur. Las tres versiones admiten los tipos de techo `"duas aguas"` y `"laje plana"`. Si un valor está fuera del rango permitido, el programa lo rechaza e indica el nombre del campo.
+
+## El proceso, de principio a fin
+
+🧠 tú · 🤖 Claude Code o Codex · ⚙️ programa
+
+| # | Paso | Quién | Comando |
+|---|---|---|---|
+| 1 | Indicar la dirección, las medidas, los colores y los textos | 🧠 | — |
+| 2 | Descargar el mapa (latitud y longitud del centro del terreno) | ⚙️ | `python3 ferramentas/mapa.py -25.43050 -49.26780 dados/mapas/meu.json` |
+| 3 | Crear la ficha a partir del ejemplo | 🤖 | `cp fichas/vinhedo-21.json fichas/meu.json` y editar |
+| 4 | Ver las imágenes para revisar la escena | 🧠 | `node ferramentas/maquete.mjs --ficha fichas/meu.json --mapa dados/mapas/meu.json --versao todas --folha` |
+| 5 | Generar los videos | ⚙️ | el mismo comando, sin `--folha` → `saida/meu/<versao>/video.mp4` |
+| 6 | Elegir la versión y terminar en el editor de video | 🧠 | — |
+
+Si no tienes tarjeta gráfica, añade `--sem-gpu` (el proceso será mucho más lento). Pruebas con `bash testes/rodar.sh` → `9/9`.
+
+## Cómo se crearon las tres versiones (13/12/2026)
+
+Se usaron la misma petición, la misma ficha y el mismo mapa. Se hizo una ronda por IA, las tres a la vez.
+
+| | Opus 5.5 (medio) | Astra 6.3 (medio) | Fable 5.2 (alto) |
+|---|---|---|---|
+| Tiempo para crear la escena | 8 min 1 s | 3 min 53 s | 30 min 56 s |
+| Rondas de corrección, según la IA | 4 | 3 | 4 |
+| Tiempo para generar el video | 18 s | 7 s | 11 s |
+| Limitación conocida | el nombre de la calle queda cortado al final | mapa oscuro y solo dos tipos de techo | al principio se ve poco de la calle y, en edificios bajos, el marcador toca el texto un instante |
+
+Después de la prueba, se añadió una franja oscura detrás del crédito del mapa en la versión de Opus. Todo lo demás quedó tal como lo entregó cada IA. El resultado corresponde únicamente a esta prueba.
+
+## Licencia
+
+El código tiene licencia MIT. Los mapas son © colaboradores de OpenStreetMap y tienen licencia ODbL. Mantén el crédito en pantalla. Los edificios de los ejemplos son ficticios.
+
+INEMA.CLUB · https://inema.club

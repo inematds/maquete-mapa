@@ -1,0 +1,48 @@
+{
+ "aviso": "prédio fictício",
+ "nome": "Torre Araucária",
+ "cidade": "Bento Gonçalves",
+ "texto": {
+  "linha1": "No centro de Bento Gonçalves,",
+  "linha2": "nasce a Torre Araucária",
+  "nota": "maquete ilustrativa · prédio fictício"
+ },
+ "predio": {
+  "frente_m": 20,
+  "fundo_m": 15,
+  "giro_graus": -5,
+  "frente_olha_para": "sul (z positivo), Rua Saldanha Marinho",
+  "terreo": {
+   "altura_m": 4,
+   "tipo": "vitrine"
+  },
+  "andares": 8,
+  "altura_andar_m": 3,
+  "janelas_por_andar_frente": 5,
+  "janelas_por_andar_lado": 3,
+  "sacadas": false,
+  "telhado": {
+   "tipo": "laje plana",
+   "altura_m": 1.2,
+   "beiral_m": 0
+  },
+  "cores": {
+   "parede": "#d9d6cf",
+   "madeira": "#6d7a5a",
+   "estrutura": "#f2efe9",
+   "telhado": "#4a4f55",
+   "vidro": "#35566b"
+  }
+ },
+ "terreno_m": {
+  "frente": 30,
+  "fundo": 26
+ },
+ "marca": {
+  "fundo": "#10161d",
+  "chao": "#5d5a54",
+  "destaque": "#FACC15",
+  "texto": "#ffffff",
+  "fonte": "Sora"
+ }
+}

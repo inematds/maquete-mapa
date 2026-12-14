@@ -1,0 +1,15 @@
+{
+  "aviso": "prédio fictício",
+  "nome": "Vinhedo 21",
+  "cidade": "Bento Gonçalves",
+  "texto": { "linha1": "No centro de Bento Gonçalves,", "linha2": "nasce o Vinhedo 21", "nota": "maquete ilustrativa · prédio fictício" },
+  "predio": {
+    "frente_m": 16, "fundo_m": 12, "giro_graus": -5, "frente_olha_para": "sul (z positivo), Rua Saldanha Marinho",
+    "terreo": { "altura_m": 4, "tipo": "vitrine" },
+    "andares": 4, "altura_andar_m": 3, "janelas_por_andar_frente": 4, "janelas_por_andar_lado": 2, "sacadas": true,
+    "telhado": { "tipo": "duas aguas", "altura_m": 4.5, "beiral_m": 0.8 },
+    "cores": { "parede": "#b9a58a", "madeira": "#8a4b2a", "estrutura": "#ded8cc", "telhado": "#2f3640", "vidro": "#31434d" }
+  },
+  "terreno_m": { "frente": 26, "fundo": 22 },
+  "marca": { "fundo": "#10161d", "chao": "#5d5a54", "destaque": "#FACC15", "texto": "#ffffff", "fonte": "Sora" }
+}

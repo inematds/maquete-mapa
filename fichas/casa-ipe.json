@@ -1,0 +1,48 @@
+{
+  "aviso": "prédio fictício",
+  "nome": "Casa Ipê",
+  "cidade": "Curitiba",
+  "texto": {
+    "linha1": "No centro de Curitiba,",
+    "linha2": "nasce a Casa Ipê",
+    "nota": "maquete ilustrativa · prédio fictício"
+  },
+  "predio": {
+    "frente_m": 11,
+    "fundo_m": 9,
+    "giro_graus": -24,
+    "frente_olha_para": "sul (z positivo)",
+    "terreo": {
+      "altura_m": 4,
+      "tipo": "vitrine"
+    },
+    "andares": 2,
+    "altura_andar_m": 3,
+    "janelas_por_andar_frente": 3,
+    "janelas_por_andar_lado": 2,
+    "sacadas": true,
+    "telhado": {
+      "tipo": "duas aguas",
+      "altura_m": 3,
+      "beiral_m": 0.6
+    },
+    "cores": {
+      "parede": "#e9e2d4",
+      "madeira": "#a5622f",
+      "estrutura": "#ded8cc",
+      "telhado": "#7a3b2a",
+      "vidro": "#31434d"
+    }
+  },
+  "terreno_m": {
+    "frente": 18,
+    "fundo": 18
+  },
+  "marca": {
+    "fundo": "#10161d",
+    "chao": "#5d5a54",
+    "destaque": "#FACC15",
+    "texto": "#ffffff",
+    "fonte": "Sora"
+  }
+}

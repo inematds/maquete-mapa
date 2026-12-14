@@ -1,0 +1,15 @@
+saida/
+node_modules/
+__pycache__/
+*.log
+*.jsonl
+*.lock
+guia/assets/hero.png
+dados/osm-bruto.json
+# material interno de estudo, fora do repositório público
+referencia/
+teste-modelos/
+handoffs/
+docs/
+tempos.jsonl.txt
+guia/assets/q*.png
