@@ -84,7 +84,7 @@ There’s no need to schedule anything. The program generates the video on deman
 | What happened | What to do |
 |---|---|
 | The map server reported that it was busy | The program tries four times. If it fails, wait a few minutes. |
-| `ficha: "predio.andares" precisa ser…` | Correct the named field. Enter numbers without quotation marks. |
+| `ficha: "predio.andares" precisa ser…` (must be…) | Correct the named field. Enter numbers without quotation marks. |
 | The building landed on the street | Move the point a few meters farther into the block and download the map again. |
 | The Fable version warns that the pin or the building touches some text | Check the image at the reported time. The contact usually lasts less than half a second. If it bothers you, use another version. |
 | Rendering is very slow | Rendering takes longer without a graphics card. Start with `--tempos 4.5` before rendering the full video. |

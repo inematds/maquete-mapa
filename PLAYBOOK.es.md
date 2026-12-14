@@ -84,9 +84,9 @@ No hace falta. El video se genera cuando lo pides.
 | Qué pasó | Qué hacer |
 |---|---|
 | El servidor de mapas respondió que está ocupado | El programa hace cuatro intentos. Si falla, espera unos minutos. |
-| `ficha: "predio.andares" precisa ser…` | Corrige el campo indicado. Los números se escriben sin comillas. |
+| `ficha: "predio.andares" precisa ser…` (debe ser…) | Corrige el campo indicado. Los números se escriben sin comillas. |
 | El edificio quedó sobre la calle | Mueve el punto unos metros hacia el interior de la manzana y vuelve a descargar el mapa. |
-| La versión Fable avisa de que el marcador o el edificio toca un texto | Revisa la imagen del instante indicado. Suele durar menos de medio segundo. Si te molesta, usa otra versión. |
+| La versión Fable avisa de que el pin o el edificio toca un texto | Revisa la imagen del instante indicado. Suele durar menos de medio segundo. Si te molesta, usa otra versión. |
 | El programa va muy lento | Esto es habitual si no tienes tarjeta gráfica. Empieza con `--tempos 4.5` antes de generar el video completo. |
 
 ## 7. Próximos pasos

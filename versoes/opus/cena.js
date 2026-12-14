@@ -287,7 +287,7 @@ function textos(t) {
   for (const o of TXT) { const k = sai(fase(t, o.t, o.t + 0.35)); if (!k) continue; c.save(); c.globalAlpha = k * (o.op || 1); c.font = `${o.peso} ${o.px}px ${FONTE}`; c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 18; c.shadowOffsetY = 2; c.fillStyle = o.cor; c.fillText(o.s, L / 2, o.y + (1 - k) * 22); c.restore(); }
   // faixa escura atrás do crédito: nome de rua que passa por baixo não atrapalha a leitura
   { const g = c.createLinearGradient(0, 1700, 0, 1830); g.addColorStop(0, 'rgba(8,8,10,0)'); g.addColorStop(1, 'rgba(8,8,10,.94)'); c.save(); c.fillStyle = g; c.fillRect(0, 1700, L, A - 1700); c.restore(); }
-  c.save(); c.font = `400 25px ${FONTE}`; c.globalAlpha = 0.85; c.fillStyle = M.texto; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 10; c.fillText(`Mapa: ${mapa.credito}`, L / 2, 1838); c.restore();
+  c.save(); c.font = `400 25px ${FONTE}`; c.globalAlpha = 0.85; c.fillStyle = M.texto; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 10; c.fillText(mapa.credito, L / 2, 1838); c.restore();
 }
 // conferência: onde o pino e o prédio ficam na tela em t
 const medir = t => { const o = arruma(t); lerCam(o); const s = pino.scale.y, d = V3(Math.cos(o.az * RAD), 0, -Math.sin(o.az * RAD)).multiplyScalar(s * 0.36), p = pino.position, cima = p.clone().add(V3(0, s, 0)); return { t, pinoTopo: s > 0.05 ? Math.round(naTela(cima)[1]) : null, pinoPonta: Math.round(naTela(p)[1]), ...Object.fromEntries(Object.entries(o).map(([k, v]) => [k, +v.toFixed(2)])) }; };
