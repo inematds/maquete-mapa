@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Maqueta en el mapa es un kit gratuito que convierte la ficha de un edificio en un video vertical de 5 segundos, sin sonido. El marcador cae sobre un mapa de calles reales y la maqueta 3D se levanta piso a piso. Está pensado para quienes venden inmuebles sobre plano, para pequeñas constructoras y para quienes hacen videos para clientes. Incluye tres versiones de la misma escena, creadas por tres IA (Opus 5.5, Astra 6.3 y Fable 5.2). Necesitas una computadora y Claude Code o Codex.
+Maqueta en el mapa es un kit gratuito que convierte la ficha de un edificio en un video vertical de 5 segundos, sin sonido. El marcador cae sobre un mapa de calles reales y la maqueta 3D se levanta piso por piso. Sirve para quienes venden inmuebles sobre plano, para pequeñas constructoras y para quienes hacen videos para clientes. Incluye tres versiones de la misma escena, creadas por tres IAs (Opus 5.5, Astra 6.3 y Fable 5.2). Necesitas una computadora y Claude Code o Codex, con una suscripción a Claude o ChatGPT. Probado en Linux; en Windows y Mac, aún no.
 
 ## 📖 Guía de uso
 
@@ -17,7 +17,7 @@ Guía completa con las tres versiones **https://inematds.github.io/maquete-mapa/
 Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/vinhedo-21.json). Quiero un video de 5 segundos en el que mi edificio se levante sobre el mapa. Antes de instalar o crear nada, dime en palabras sencillas qué le falta a mi computadora y espera mi aprobación. Después pregúntame, una cosa a la vez, el nombre del edificio, la ciudad y la dirección del terreno, el ancho y el fondo, cuántos pisos hay por encima de la planta baja, cuántas ventanas hay por piso, si tiene balcón, si el techo es a dos aguas o plano, los colores y las dos frases que aparecen en pantalla. Si no sé alguna medida, di que es una estimación y pídeme que la confirme. No la inventes. Busca conmigo la latitud y la longitud del terreno, descarga el mapa, crea mi ficha sin modificar los ejemplos y muéstramela en portugués antes de generar nada. Cuando te dé mi aprobación, genera imágenes para revisar la escena y después el video en las tres versiones. Dime dónde están los archivos. Si es un edificio real, el aviso en pantalla debe decir "maqueta ilustrativa".
+Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/vinhedo-21.json). Quiero un video de 5 segundos en el que mi edificio se levante sobre el mapa. Antes de instalar o crear nada, dime en palabras sencillas qué le falta a mi computadora y espera mi aprobación. Después pregúntame, una cosa a la vez, el nombre del edificio, la ciudad y la dirección del terreno, el ancho y el fondo, cuántos pisos hay por encima de la planta baja, cuántas ventanas hay por piso, si tiene balcón, si el techo es a dos aguas o plano, los colores y las dos frases que aparecen en pantalla. Si no sé alguna medida, di que es una estimación y pídeme que la confirme. No la inventes. Busca conmigo la latitud y la longitud del terreno, descarga el mapa, crea mi ficha sin modificar los ejemplos y muéstramela en palabras sencillas antes de generar nada. Cuando te dé mi aprobación, genera imágenes para revisar la escena y después el video en las tres versiones. Dime dónde están los archivos. Si es un edificio real, el aviso en pantalla debe decir "maqueta ilustrativa".
 ```
 
 ## Qué no hace
@@ -82,7 +82,7 @@ Se usaron la misma petición, la misma ficha y el mismo mapa. Se hizo una ronda 
 | Tiempo para crear la escena | 8 min 1 s | 3 min 53 s | 30 min 56 s |
 | Rondas de corrección, según la IA | 4 | 3 | 4 |
 | Tiempo para generar el video | 18 s | 7 s | 11 s |
-| Limitación conocida | el nombre de la calle queda cortado al final | mapa oscuro y solo dos tipos de techo | al principio se ve poco de la calle y, en edificios bajos, el marcador toca el texto un instante |
+| Límite conocido | el nombre de la calle aparece cortado en parte del video | mapa oscuro; el nombre de la calle desaparece cuando el edificio se eleva; solo dos tejados | al principio se ve poca calle; el nombre de la calle puede desaparecer antes del final; si el edificio es bajo, el marcador toca el texto por un instante |
 
 Después de la prueba, se añadió una franja oscura detrás del crédito del mapa en la versión de Opus. Todo lo demás quedó tal como lo entregó cada IA. El resultado corresponde únicamente a esta prueba.
 

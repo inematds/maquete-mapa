@@ -6,7 +6,7 @@
 
 ## What it is
 
-Model on the Map is a free kit that turns a building specification into a silent, 5-second vertical video. A pin drops onto a real street map, and the 3D model rises floor by floor. It’s designed for people who sell properties before construction, small construction companies, and people who make videos for clients. It includes three versions of the same scene, created by three AI models (Opus 5.5, Astra 6.3, and Fable 5.2). You need a computer and either Claude Code or Codex.
+Model on the Map is a free kit that turns a building’s specs into a silent, five-second vertical video. A pin drops onto a real street map, and a 3D model rises one floor at a time. It’s designed for people selling off-plan properties, small construction companies, and anyone who makes videos for clients. It includes three versions of the same scene, each created by a different AI model (Opus 5.5, Astra 6.3, and Fable 5.2). You’ll need a computer and either Claude Code with a Claude subscription or Codex with a ChatGPT subscription. Tested on Linux. Windows and Mac have yet to be tested.
 
 ## 📖 User guide
 
@@ -17,7 +17,7 @@ Full guide with all three versions at **https://inematds.github.io/maquete-mapa/
 Open Claude Code or Codex in a folder of your own and paste this:
 
 ```text
-Read the repository at https://github.com/inematds/maquete-mapa (README.md and fichas/vinhedo-21.json). I want a 5-second video of my building rising on the map. Before installing or creating anything, tell me in plain language what’s missing from my computer and wait for my approval. Then ask me one thing at a time: the building name, the city and street address of the site, the building’s width and depth, the number of floors above the ground floor, the number of windows per floor, whether there’s a balcony, whether the roof is gabled or flat, the colors, and the two phrases that appear on screen. If I don’t know a measurement, tell me it’s an estimate and ask me to confirm it. Don’t make up measurements. Work with me to find the site’s latitude and longitude, download the map, create my specification without changing the examples, and show it to me in Portuguese before generating anything. Once I approve, generate preview images followed by the video in all three versions, and tell me where the files are. If it’s a real building, the on-screen notice must say "illustrative model".
+Read the repository at https://github.com/inematds/maquete-mapa (README.md and fichas/vinhedo-21.json). I want a 5-second video of my building rising on the map. Before installing or creating anything, tell me in plain language what’s missing from my computer and wait for my approval. Then ask me one thing at a time: the building name, the city and street address of the site, the building’s width and depth, the number of floors above the ground floor, the number of windows per floor, whether there’s a balcony, whether the roof is gabled or flat, the colors, and the two phrases that appear on screen. If I don’t know a measurement, tell me it’s an estimate and ask me to confirm it. Don’t make up measurements. Work with me to find the site’s latitude and longitude, download the map, create my specification without changing the examples, and show it to me in plain language before generating anything. Once I approve, generate preview images followed by the video in all three versions, and tell me where the files are. If it’s a real building, the on-screen notice must say "illustrative model".
 ```
 
 ## What it doesn’t do
@@ -33,7 +33,7 @@ Read the repository at https://github.com/inematds/maquete-mapa (README.md and f
 ### Prerequisites
 
 - Node.js 20 or later, Python 3.8 or later, FFmpeg, and Playwright with Chromium.
-- Tested on Linux ARM64 (Ubuntu) with Node 24, Python 3.12, and an NVIDIA GB10 GPU on 13/12/2026. Windows and macOS were not tested.
+- Tested on Linux ARM64 (Ubuntu) with Node 24, Python 3.12, and an NVIDIA GB10 GPU on December 13, 2026. Windows and macOS were not tested.
 
 ```bash
 git clone https://github.com/inematds/maquete-mapa && cd maquete-mapa
@@ -73,7 +73,7 @@ Copy `fichas/vinhedo-21.json`. `andares` counts the floors **above the ground fl
 
 If you don’t have a GPU, add `--sem-gpu` (much slower). Run the tests with `bash testes/rodar.sh` → `9/9`.
 
-## How the three versions were made (13/12/2026)
+## How the three versions were made (December 13, 2026)
 
 All three AI models ran at the same time, with one run per model using the same prompt, building specification, and map.
 
@@ -82,7 +82,7 @@ All three AI models ran at the same time, with one run per model using the same 
 | Time to create the scene | 8 min 1 s | 3 min 53 s | 30 min 56 s |
 | Rounds of revisions, as reported by the AI | 4 | 3 | 4 |
 | Time to generate the video | 18 s | 7 s | 11 s |
-| Known limitation | The street name gets cut off at the end | The map is dark and only two roof types are supported | The opening shows little of the street. With a short building, the pin briefly touches the text. |
+| Known limitation | the street name is cut off in part of the video | dark map; the street name disappears as the building rises; only two roof types | little of the street is visible at the start; the street name may disappear before the end; on a low-rise building, the pin briefly touches the text |
 
 After the test, the Opus version got a dark strip behind the map attribution. Everything else is as each AI delivered it. These results reflect performance on this specific test.
 

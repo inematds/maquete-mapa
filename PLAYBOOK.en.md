@@ -14,7 +14,7 @@ building data ─→ ficha.json ───────┘
 
 - Node.js 20+, Python 3.8+, FFmpeg, and Playwright with Chromium. All free.
 - Claude Code or Codex, through the subscription you already use.
-- Tested on Linux with an NVIDIA graphics card on 13/12/2026.
+- Tested on Linux with an NVIDIA graphics card on December 13, 2026.
 
 ## 3. The final directory tree
 
