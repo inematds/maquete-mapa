@@ -58,6 +58,24 @@ node ferramentas/maquete.mjs --versao todas      # exemplo pronto
 
 Copie `fichas/vinhedo-21.json`. `andares` conta os andares **acima do térreo**. `giro_graus` vira o prédio: 0 deixa a frente para o sul. Telhados garantidos nas três versões: `"duas aguas"` e `"laje plana"`. Valor fora do limite é recusado, com o nome do campo.
 
+## Gastar pouco, ou nada
+
+A IA só preenche a ficha. O mapa e o vídeo saem de programas no seu computador.
+
+**Sem IA:** copie a ficha, edite num editor de texto e rode:
+
+```bash
+cp fichas/vinhedo-21.json fichas/meu.json        # edite medidas, andares, cores e frases
+python3 ferramentas/mapa.py LATITUDE LONGITUDE dados/mapas/meu.json
+node ferramentas/maquete.mjs --ficha fichas/meu.json --mapa dados/mapas/meu.json --versao opus --folha
+```
+
+Confira as fotos e repita a última linha sem `--folha` para gerar o vídeo.
+
+**Com um modelo menor:** abra a pasta do kit com `claude --model haiku` e mande a foto do prédio, a posição no mapa e as medidas. Se ele contar errado, tente `claude --model sonnet`. O Opus só faz falta para criar uma cena nova.
+
+Estimativa, não medida: 20 a 40 mil tokens novos por prédio, fora a releitura da conversa. Haiku, Sonnet e DeepSeek ainda não foram testados neste kit.
+
 ## O processo, do início ao fim
 
 🧠 você · 🤖 Claude Code ou Codex · ⚙️ programa

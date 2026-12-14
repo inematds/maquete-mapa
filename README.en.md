@@ -58,6 +58,24 @@ node ferramentas/maquete.mjs --versao todas      # ready-to-run example
 
 Copy `fichas/vinhedo-21.json`. `andares` counts the floors **above the ground floor**. `giro_graus` rotates the building. A value of 0 points the front south. All three versions support `"duas aguas"` and `"laje plana"` roofs. If a value falls outside the allowed range, the program rejects it and names the field.
 
+## Spend little, or nothing
+
+The AI only fills in the building specification. The map and the video come from programs on your computer.
+
+**Without AI:** copy the specification, edit it in a text editor, and run:
+
+```bash
+cp fichas/vinhedo-21.json fichas/meu.json        # edit measurements, floors, colors, and on-screen text
+python3 ferramentas/mapa.py LATITUDE LONGITUDE dados/mapas/meu.json
+node ferramentas/maquete.mjs --ficha fichas/meu.json --mapa dados/mapas/meu.json --versao opus --folha
+```
+
+Check the photos and run the last line again without `--folha` to generate the video.
+
+**With a smaller model:** open the kit folder with `claude --model haiku` and send the photo of the building, its position on the map, and the measurements. If it counts wrong, try `claude --model sonnet`. Opus is only needed to create a new scene.
+
+Estimated, not measured: 20,000 to 40,000 new tokens per building, not counting rereading the conversation. Haiku, Sonnet, and DeepSeek haven't been tested with this kit yet.
+
 ## The process from start to finish
 
 🧠 you · 🤖 Claude Code or Codex · ⚙️ program

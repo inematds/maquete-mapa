@@ -508,6 +508,42 @@
 </div>
 </div></section>
 
+<section id="gasto"><div class="wrap">
+<p class="kicker">Cuánto gasta</p>
+<h2>La IA solo completa la ficha. Se puede gastar poco, o nada.</h2>
+<p class="sub">La ficha es un archivo de texto que describe tu edificio: pisos, ventanas, balcones, techo, medidas, colores y las frases de la pantalla. El programa lee la ficha y dibuja la maqueta en tu computadora, sin usar la IA.</p>
+<div class="tabela-wrap"><table class="tabela">
+<thead><tr><th>Quién la completa</th><th>¿Sirve para esto?</th><th>Qué gasta</th></tr></thead>
+<tbody>
+<tr><th>Tú, a mano</th><td>Sí. Tú cuentas pisos y ventanas y eliges los colores.</td><td>Nada de IA, solo tu tiempo.</td></tr>
+<tr><th>Haiku</th><td>Debería bastar: lee la foto y completa campos. Es por donde conviene empezar.</td><td>Tu suscripción a Claude, menos que Opus.</td></tr>
+<tr><th>Sonnet</th><td>Es el plan B, si Haiku cuenta mal.</td><td>Tu suscripción a Claude.</td></tr>
+<tr><th>Opus</th><td>Sí, pero es más de lo que pide la ficha. Resérvalo para crear una escena nueva.</td><td>Tu suscripción a Claude, más que los otros dos.</td></tr>
+<tr><th>DeepSeek</th><td>Puede completarla a partir de tu descripción. Para leer la foto, verifica antes si el modelo acepta imágenes.</td><td>Se cobra aparte, si lo usas por la API (el acceso de pago por uso).</td></tr>
+</tbody>
+</table></div>
+<div class="duas">
+<div class="bloco">
+<h3>Qué enviarle a la IA</h3>
+<ul class="lista sim">
+<li><div><strong>Una foto o dibujo del edificio</strong><span>de preferencia que muestre el frente y un costado.</span></div></li>
+<li><div><strong>La ubicación en el mapa</strong><span>la latitud y la longitud, o el enlace del mapa con el pin en el terreno.</span></div></li>
+<li><div><strong>Lo que la foto no muestra</strong><span>ancho y fondo en metros, nombre del edificio y las dos frases. Sin las medidas, la IA las estima y tú las confirmas.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Cómo gastar menos</h3>
+<ul class="lista sim">
+<li><div><strong>Envía todo de una vez</strong><span>cada ida y vuelta hace que la IA vuelva a leer la conversación.</span></div></li>
+<li><div><strong>Pide una sola versión</strong><span>revisar las fotos de las tres gasta más.</span></div></li>
+<li><div><strong>Revisa el conteo</strong><span>los pisos y ventanas en una foto inclinada son el error más probable. El programa rechaza valores fuera del límite, pero no detecta un conteo equivocado.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="medido" style="margin-top:22px">Nuestra estimación es de 20 a 40 mil tokens nuevos por edificio (un token es el fragmento de texto que la IA cuenta como uso), sin contar la relectura de la conversación. Todavía no hemos medido ese gasto ni probado Haiku, Sonnet y DeepSeek en este kit.</p>
+<p class="sub" style="font-size:.93rem">¿Quieres hacerlo sin IA? El paso a paso está en el <a href="https://github.com/inematds/maquete-mapa/blob/main/README.es.md#gastar-poco-o-nada" target="_blank" rel="noopener">README</a>.</p>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">En la práctica</p>
 <h2>Para empezar, pega esta instrucción en tu IA</h2>

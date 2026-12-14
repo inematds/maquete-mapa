@@ -508,6 +508,42 @@
 </div>
 </div></section>
 
+<section id="gasto"><div class="wrap">
+<p class="kicker">What it costs</p>
+<h2>The AI only fills in the spec sheet. You can spend little, or nothing.</h2>
+<p class="sub">The spec sheet is a text file that describes your building: floors, windows, balconies, roof, measurements, colors, and the on-screen text. The program reads the spec sheet and draws the model on your computer, without using AI.</p>
+<div class="tabela-wrap"><table class="tabela">
+<thead><tr><th>Who fills it in</th><th>Is it good for this?</th><th>What it costs</th></tr></thead>
+<tbody>
+<tr><th>You, by hand</th><td>Yes. You count floors and windows and choose the colors.</td><td>No AI, just your time.</td></tr>
+<tr><th>Haiku</th><td>Should be enough: it reads the photo and fills in fields. Start here.</td><td>Your Claude subscription, less than Opus.</td></tr>
+<tr><th>Sonnet</th><td>It's plan B, if Haiku miscounts.</td><td>Your Claude subscription.</td></tr>
+<tr><th>Opus</th><td>Yes, but it's more than the spec sheet calls for. Save it for creating a new scene.</td><td>Your Claude subscription, more than the other two.</td></tr>
+<tr><th>DeepSeek</th><td>It can fill it in from your description. To read the photo, first check whether the model accepts images.</td><td>A separate bill, if you use it through the API (pay-per-use access).</td></tr>
+</tbody>
+</table></div>
+<div class="duas">
+<div class="bloco">
+<h3>What to send the AI</h3>
+<ul class="lista sim">
+<li><div><strong>A photo or drawing of the building</strong><span>preferably showing the front and one side.</span></div></li>
+<li><div><strong>The location on the map</strong><span>the latitude and longitude, or the map link with the pin on the lot.</span></div></li>
+<li><div><strong>What the photo doesn't show</strong><span>width and depth in meters, the building's name, and the two on-screen lines. Without the measurements, the AI estimates them and you confirm.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>How to spend less</h3>
+<ul class="lista sim">
+<li><div><strong>Send everything at once</strong><span>each back-and-forth makes the AI reread the conversation.</span></div></li>
+<li><div><strong>Ask for just one version</strong><span>checking the photos of all three costs more.</span></div></li>
+<li><div><strong>Check the count</strong><span>floors and windows in an angled photo are the most likely mistake. The program rejects values outside the limits, but it doesn't notice a wrong count.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="medido" style="margin-top:22px">Our estimate is 20,000 to 40,000 new tokens per building (a token is the chunk of text the AI counts as usage), not including rereading the conversation. We haven't measured this usage yet or tested Haiku, Sonnet, or DeepSeek with this kit.</p>
+<p class="sub" style="font-size:.93rem">Want to do it without AI? The step-by-step instructions are in the <a href="https://github.com/inematds/maquete-mapa/blob/main/README.en.md#spend-little-or-nothing" target="_blank" rel="noopener">README</a>.</p>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">In practice</p>
 <h2>To get started, paste this prompt into your AI</h2>
