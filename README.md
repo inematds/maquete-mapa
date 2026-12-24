@@ -26,6 +26,25 @@ Leia o repositório https://github.com/inematds/maquete-mapa (README.md e fichas
 - Não copia fachada curva nem planta que não seja retangular.
 - Não substitui o projeto aprovado: é maquete ilustrativa.
 
+## O que vem no kit
+
+Este kit serve para mostrar um prédio que ainda não existe subindo no mapa real da cidade, num vídeo vertical de 5 segundos para abrir o seu anúncio. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Fichas de prédio](fichas)**: guardam medidas, andares, janelas, telhado, cores e frases; são três prédios fictícios para copiar e trocar os dados.
+- **[Programa do mapa](ferramentas/mapa.py)**: baixa as ruas em volta do terreno, mostra a rua mais próxima e avisa se o ponto está perto demais dela.
+- **[Programa do vídeo](ferramentas/maquete.mjs)**: confere a ficha, aponta o campo errado e gera fotos de conferência ou o vídeo de 5 segundos, sem som.
+- **[Três versões da cena](versoes)**: mostram o pino caindo no mapa e o prédio subindo andar por andar, cada uma no estilo da IA que a criou.
+
+**O que vem junto**
+
+- **[Dois mapas prontos](dados/mapas)**: trazem as ruas do centro de Bento Gonçalves e de Curitiba, para testar os exemplos sem baixar outro mapa.
+- **[Pedido para criar outra cena](PEDIDO.md)**: explica à sua IA o que acontece em cada segundo e as regras para ela montar uma versão nova.
+- **[Playbook](PLAYBOOK.md)**: ensina o caminho da instalação ao vídeo, com uma conferência por passo e o que fazer quando der errado.
+- **[Testes do kit](testes/rodar.sh)**: rodam 9 conferências: ficha errada é recusada, as três versões abrem e o mapa sai com as medidas certas.
+- **[Base da cena](comum)**: reúne a página que abre a cena, a letra dos textos e o three.js, a biblioteca que desenha em 3D.
+
 ---
 
 ## Instalação técnica

@@ -26,6 +26,25 @@ Read the repository https://github.com/inematds/maquete-mapa (README.md and fich
 - It can’t reproduce curved façades or non-rectangular floor plans.
 - The illustrative model doesn’t replace the approved building design.
 
+## What’s in the kit
+
+This kit helps you show a building that hasn’t been built yet rising on the real map of the city, in a 5-second vertical video to open your ad. Here’s what you get:
+
+**The main pieces**
+
+- **[Building spec sheets](fichas)**: store the dimensions, floors, windows, roof, colors, and text; there are three fictional buildings to copy and swap in your own details.
+- **[Map program](ferramentas/mapa.py)**: downloads the streets around the lot, shows the closest street, and warns you if the spot is too close to it.
+- **[Video program](ferramentas/maquete.mjs)**: checks the spec sheet, points out the field with the error, and generates preview images or the 5-second video, with no sound.
+- **[Three versions of the scene](versoes)**: show the pin dropping on the map and the building rising story by story, each in the style of the AI that created it.
+
+**What else is included**
+
+- **[Two ready-made maps](dados/mapas)**: include the streets of downtown Bento Gonçalves and Curitiba, so you can test the examples without downloading another map.
+- **[Prompt for creating another scene (in Portuguese)](PEDIDO.md)**: tells your AI what happens in each second and the rules for building a new version.
+- **[Playbook](PLAYBOOK.en.md)**: walks you through everything from installation to video, with a check at each step and what to do when something goes wrong.
+- **[Kit tests](testes/rodar.sh)**: run 9 checks: a spec sheet with errors is rejected, all three versions open, and the map comes out with the right dimensions.
+- **[Scene base](comum)**: brings together the page that opens the scene, the font for the text, and three.js, the library that draws in 3D.
+
 ---
 
 ## Technical installation

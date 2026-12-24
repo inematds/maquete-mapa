@@ -26,6 +26,25 @@ Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/
 - No reproduce fachadas curvas ni plantas que no sean rectangulares.
 - No sustituye el proyecto aprobado. Es una maqueta ilustrativa.
 
+## Qué incluye el kit
+
+Este kit te ayuda a mostrar un edificio que todavía no existe levantándose sobre el mapa real de la ciudad, en un video vertical de 5 segundos para abrir tu anuncio. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Fichas de edificio](fichas)**: guardan las medidas, los pisos, las ventanas, el techo, los colores y los textos; son tres edificios inventados para copiar y cambiar los datos.
+- **[Programa del mapa](ferramentas/mapa.py)**: descarga las calles alrededor del terreno, muestra la calle más cercana y avisa si el punto está demasiado cerca de ella.
+- **[Programa del video](ferramentas/maquete.mjs)**: revisa la ficha, señala el campo que está mal y genera fotos de revisión o el video de 5 segundos, sin sonido.
+- **[Tres versiones de la escena](versoes)**: muestran el pin cayendo sobre el mapa y el edificio levantándose piso por piso, cada una con el estilo de la IA que la creó.
+
+**Qué más incluye**
+
+- **[Dos mapas listos](dados/mapas)**: traen las calles del centro de Bento Gonçalves y de Curitiba, para probar los ejemplos sin descargar otro mapa.
+- **[Instrucción para crear otra escena (en portugués)](PEDIDO.md)**: le explica a tu IA qué pasa en cada segundo y las reglas para que arme una versión nueva.
+- **[Playbook](PLAYBOOK.es.md)**: enseña el camino desde la instalación hasta el video, con una revisión en cada paso y qué hacer cuando algo sale mal.
+- **[Pruebas del kit](testes/rodar.sh)**: ejecutan 9 revisiones: una ficha con errores se rechaza, las tres versiones abren y el mapa sale con las medidas correctas.
+- **[Base de la escena](comum)**: reúne la página que abre la escena, la tipografía de los textos y three.js, la biblioteca que dibuja en 3D.
+
 ---
 
 ## Instalación técnica
