@@ -484,6 +484,27 @@
 </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">Cuánto cuesta</p>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit, los programas y el mapa son gratis. Para que la IA llene la ficha por ti, necesitas la suscripción de Claude o de ChatGPT: revisa el precio en el sitio oficial. El kit no cobra por video, y puedes hacer todo sin IA, editando la ficha a mano.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Te pregunta los datos del edificio, llena la ficha y ejecuta los programas por ti. Esto consume el límite de tu plan. Crear una escena nueva consume más.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Descarga las calles, revisa la ficha y genera las fotos y el video en tu computadora. No consume IA, ni siquiera si repites el video a mano.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Solo Overpass, un servicio público que entrega las calles de OpenStreetMap. Es gratis y no pide clave. Los dos mapas de ejemplo ya vienen en el kit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Pegar la solicitud y responder las preguntas sobre el edificio</td><td data-l="Quién lo hace">🧠 Claude Code o Codex</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Crear la ficha del edificio a partir del ejemplo</td><td data-l="Quién lo hace">🧠 Claude Code o Codex (o tú, a mano)</td><td data-l="Qué gasta">límite de tu plan; nada si lo haces a mano</td><td data-l="Dónde se cambia el modelo"><code>--model</code> al abrir Claude Code; en Codex, el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Descargar las calles alrededor del terreno</td><td data-l="Quién lo hace">🔌 Overpass (OpenStreetMap)</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Generar las fotos de revisión y el video de 5 segundos</td><td data-l="Quién lo hace">⚙️ programa en tu computadora</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Revisar las fotos y elegir la versión</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Opcional: pedirle a la IA una escena nueva, en otro estilo</td><td data-l="Quién lo hace">🧠 Claude Code o Codex</td><td data-l="Qué gasta">límite de tu plan, más que la ficha</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+</table></div>
+<p class="cu-n">El README estima, sin haberlo medido, de 20 a 40 mil tokens nuevos (fragmentos de texto que la IA lee y escribe) por edificio, sin contar la relectura de la conversación.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de instalar</p>
 <h2>Qué necesitas y qué no promete el kit</h2>

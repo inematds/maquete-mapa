@@ -26,6 +26,14 @@ Read the repository https://github.com/inematds/maquete-mapa (README.md and fich
 - It can’t reproduce curved façades or non-rectangular floor plans.
 - The illustrative model doesn’t replace the approved building design.
 
+## How much it costs
+
+The guide, the kit, the programs, and the map are free. For the AI to fill out the spec sheet for you, you need a Claude or ChatGPT subscription: check the price on the official website. The kit doesn't charge per video, and you can do everything without AI by editing the spec sheet by hand.
+
+- **🧠 AI:** It asks for the building's details, fills out the spec sheet, and runs the programs for you. This uses up your plan's limit. Creating a new scene uses more.
+- **⚙️ Software, no AI:** It downloads the streets, checks the spec sheet, and makes the photos and the video on your computer. It doesn't use any AI, even if you remake the video by hand.
+- **🔌 External service:** Just Overpass, a public service that delivers the streets from OpenStreetMap. It's free and doesn't ask for a key. The two sample maps already come with the kit.
+
 ## What’s in the kit
 
 This kit helps you show a building that hasn’t been built yet rising on the real map of the city, in a 5-second vertical video to open your ad. Here’s what you get:

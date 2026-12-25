@@ -484,6 +484,27 @@
 </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the kit, the programs, and the map are free. For the AI to fill out the spec sheet for you, you need a Claude or ChatGPT subscription: check the price on the official website. The kit doesn't charge per video, and you can do everything without AI by editing the spec sheet by hand.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>It asks for the building's details, fills out the spec sheet, and runs the programs for you. This uses up your plan's limit. Creating a new scene uses more.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>It downloads the streets, checks the spec sheet, and makes the photos and the video on your computer. It doesn't use any AI, even if you remake the video by hand.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Just Overpass, a public service that delivers the streets from OpenStreetMap. It's free and doesn't ask for a key. The two sample maps already come with the kit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the request and answer the questions about the building</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Create the building's spec sheet from the sample</td><td data-l="Who does it">🧠 Claude Code or Codex (or you, by hand)</td><td data-l="What it uses">your plan's limit; nothing if done by hand</td><td data-l="Where to change the model"><code>--model</code> when opening Claude Code; in Codex, the model in the open session</td></tr>
+<tr><td data-l="Step">Download the streets around the site</td><td data-l="Who does it">🔌 Overpass (OpenStreetMap)</td><td data-l="What it uses">free</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Make the check photos and the 5-second video</td><td data-l="Who does it">⚙️ program on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Check the photos and pick the version</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Optional: ask the AI for a new scene in a different style</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit, more than the spec sheet</td><td data-l="Where to change the model">the model in the open session</td></tr>
+</table></div>
+<p class="cu-n">The README estimates, without having measured it, 20 to 40 thousand new tokens (pieces of text the AI reads and writes) per building, not counting rereading the conversation.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
 <h2>What you need and what the kit doesn’t promise</h2>

@@ -26,6 +26,14 @@ Lee el repositorio https://github.com/inematds/maquete-mapa (README.md y fichas/
 - No reproduce fachadas curvas ni plantas que no sean rectangulares.
 - No sustituye el proyecto aprobado. Es una maqueta ilustrativa.
 
+## Cuánto cuesta
+
+La guía, el kit, los programas y el mapa son gratis. Para que la IA llene la ficha por ti, necesitas la suscripción de Claude o de ChatGPT: revisa el precio en el sitio oficial. El kit no cobra por video, y puedes hacer todo sin IA, editando la ficha a mano.
+
+- **🧠 IA:** Te pregunta los datos del edificio, llena la ficha y ejecuta los programas por ti. Esto consume el límite de tu plan. Crear una escena nueva consume más.
+- **⚙️ Programa, sin IA:** Descarga las calles, revisa la ficha y genera las fotos y el video en tu computadora. No consume IA, ni siquiera si repites el video a mano.
+- **🔌 Servicio externo:** Solo Overpass, un servicio público que entrega las calles de OpenStreetMap. Es gratis y no pide clave. Los dos mapas de ejemplo ya vienen en el kit.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a mostrar un edificio que todavía no existe levantándose sobre el mapa real de la ciudad, en un video vertical de 5 segundos para abrir tu anuncio. Para eso, recibes lo siguiente:
